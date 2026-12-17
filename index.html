@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hare Krishna Electronic Works - Mathura Battery & Inverter Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Top Navigation Header -->
+    <header class="navbar">
+        <div class="brand-area">
+            <div class="brand-icon"><img src="vt-icon-batteries.webp" alt="Battery Icon"></div>
+            <div class="logo-text">
+                <span class="brand-name">HARE KRISHNA</span>
+                <span class="brand-sub">ELECTRONIC WORKS</span>
+                <span class="brand-loc">Mathura - Chhatikara Road</span>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#finder">Find Battery</a>
+            <a href="#catalog">Exchange Offer</a>
+            <a href="#order">Order Now</a>
+            <a href="#track">Track Technician</a>
+            <a href="#admin">Admin Portal</a>
+        </nav>
+
+        <div class="header-actions">
+            <!-- Emergency Hotline with Phone Icon -->
+            <a href="tel:+919411254640" class="hotline-box">
+                <span class="phone-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="#f97316" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                    </svg>
+                </span>
+                <div class="hotline-text">
+                    <small>Emergency Hotline</small>
+                    <strong>+91 9411254640</strong>
+                    <strong>+91 9411441774</strong>
+                </div>
+            </a>
+            <a href="https://wa.me/9411254640" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008c0 1.766.461 3.49 1.337 5.012L2 22l5.115-1.341a9.957 9.957 0 004.916 1.298h.004c5.522 0 10.008-4.486 10.008-10.009 0-2.674-1.041-5.188-2.932-7.079A9.936 9.936 0 0012.031 2zm5.825 14.316c-.246.693-1.432 1.326-1.996 1.409-.513.076-1.163.108-1.877-.119-.433-.138-.989-.322-1.701-.629-2.992-1.291-4.946-4.303-5.095-4.502-.149-.199-1.217-1.619-1.217-3.088 0-1.469.77-2.191 1.043-2.49.273-.299.596-.374.795-.374.199 0 .398.002.572.01.183.009.429-.07.671.512.248.598.844 2.062.918 2.212.075.149.124.324.025.523-.099.199-.149.324-.298.498-.149.174-.314.389-.448.523-.149.149-.304.311-.131.609.174.299.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.398 1.48.298.149.472.124.646-.075.174-.199.745-.871.944-1.17.199-.299.398-.249.671-.149.273.1 1.739.821 2.037.97.298.149.497.224.572.349.074.124.074.721-.172 1.414z"/>
+                </svg>
+            </a>
+            <a href="#order" class="cta-btn">Book Instant Installation</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section & Quick Battery Finder -->
+    <section id="home" class="hero-section">
+        <div class="hero-split">
+            <!-- Left Column:Title + Quick Battery Finder -->
+            <div class="hero-left">
+                <h1>HARE KRISHNA<br>ELECTRONIC WORKS</h1>
+                <p class="subtitle">Mathura's Trusted Battery & Inverter Hub since 1991</p>
+                <p class="tagline">Genuine Batteries Delivered & Installed at Your Doorstep in 45 Mins!</p>
+
+                <!-- Quick Battery Finder Box -->
+                <div id="finder" class="finder-card">
+                    <h3>Quick Battery Finder</h3>
+                
+                    <!-- Category Tabs -->
+                    <div class="category-tabs">
+                        <button type="button" class="tab active" data-category="car">🚗 Car/SUV</button>
+                        <button type="button" class="tab" data-category="bike">🏍️ Two-Wheeler</button>
+                        <button type="button" class="tab" data-category="inverter">🔋 Inverter</button>
+                        <button type="button" class="tab" data-category="solar">☀️ Solar</button>
+                    </div>
+
+                    <!-- Dropdown Form -->
+                    <form id="batteryFinderForm" class="finder-form">
+                        <select id="makeSelect" required>
+                            <option value="">Select Vehicle Make</option>
+                            <option value="maruti suzuki">Maruti Suzuki</option>
+                            <option value="hyundai">Hyundai</option>
+                            <option value="tata motors">Tata Motors</option>
+                            <option value="mahindra">Mahindra</option>
+                        </select>
+
+                        <select id="modelSelect" required>
+                            <option value="">Select Model </option>
+                            <option value="swift / baleno (35ah)">Swift / Baleno (35Ah)</option>
+                            <option value="creta / nexon (45ah)">Creta / Nexon (45Ah)</option>
+                            <option value="scorpio / xuv (65ah)">Scorpio / XUV (65Ah)</option>
+                        </select>
+
+                        <select id="fuelSelect">
+                            <option value="">Select Fuel Type</option>
+                            <option value="petrol / cng">Petrol / CNG</option>
+                            <option value="diesel">Diesel</option>
+                        </select>
+
+                        <button type="submit" class="search-btn">Find Matching Battery</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Right Column: Battery & Inverter Showcase -->
+            <div class="hero-right">
+                <div class="hero-showcase">
+                    <div class="showcase-item showcase-tubular">
+                        <img src="image_537bc37d.png" alt="Luminous Tall Tubular Battery">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 Trust Badges Bar-->
+        <div class="trust-badges">
+            <div class="badge">
+                <span class="badge-icon">🛡️</span>
+                <span>Authorized Dealer • Exide, Luminous, Amaron</span>
+            </div>
+            <div class="badge">
+                <span class="badge-icon">🚚</span>
+                <span>Within 45-Min Home Delivery & Installation</span>
+            </div>
+            <div class="badge">
+                <span class="badge-icon">🔄</span>
+                <span>Best Old Battery Exchange Discount</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Battery Catalog & Trade-In Comparison -->
+    <section id="catalog" class="catalog-section">
+        <div class="section-header">
+            <h2>Popular Batteries & Trade-In Exchange Deals</h2>
+            <p>Genuine batteries with instant old-battery exchange discount & free installation in Mathura</p>
+
+            <!-- Filter Buttons -->
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-filter="all">All Batteries</button>
+                <button type="button" class="filter-btn" data-filter="car">Car / SUV</button>
+                <button type="button" class="filter-btn" data-filter="bike">Two-Wheeler</button>
+                <button type="button" class="filter-btn" data-filter="inverter">Inverter & Solar</button>
+            </div>
+        </div>
+
+        <!-- 3-Column Battery Grid -->
+        <div class="battery-grid" id="batteryGrid">
+            <!-- Card 1 -->
+            <div class="battery-card" data-type="car">
+                <span class="tag">Best Seller • Car/SUV</span>
+                <h3>Amaron Hi-Way 12V 35Ah</h3>
+                <p class="specs">Capacity: <strong>35Ah</strong> | Warranty: <strong>55 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹4,499</span>
+                    <span class="offer-price">₹3,999</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹2,999</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Amaron Hi-Way 12V 35Ah" data-price="3999" data-exchange="1000">Order Now</button>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="battery-card" data-type="car">
+                <span class="tag">High Performance • Car/SUV</span>
+                <h3>Exide Mileage 12V 45Ah</h3>
+                <p class="specs">Capacity: <strong>45Ah</strong> | Warranty: <strong>48 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹5,300</span>
+                    <span class="offer-price">₹4,800</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹3,600</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Exide Mileage 12V 45Ah" data-price="4800" data-exchange="1200">Order Now</button>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="battery-card" data-type="inverter">
+                <span class="tag">Long Backup • Inverter</span>
+                <h3>Luminous Red Charge 150Ah</h3>
+                <p class="specs">Capacity: <strong>150Ah Tall Tubular</strong> | Warranty: <strong>36 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹13,200</span>
+                    <span class="offer-price">₹11,500</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹8,500</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Luminous Red Charge 150Ah" data-price="11500" data-exchange="3000">Order Now</button>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="battery-card" data-type="inverter">
+                <span class="tag">Heavy Duty • Solar / Home</span>
+                <h3>Exide InvaTubular 200Ah</h3>
+                <p class="specs">Capacity: <strong>200Ah Tubular</strong> | Warranty: <strong>60 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹16,800</span>
+                    <span class="offer-price">₹14,900</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹11,200</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Exide InvaTubular 200Ah" data-price="14900" data-exchange="3700">Order Now</button>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="battery-card" data-type="bike">
+                <span class="tag">Zero Maintenance • Bike</span>
+                <h3>Amaron Pro Bike Rider 4Ah</h3>
+                <p class="specs">Capacity: <strong>4Ah VRLA</strong> | Warranty: <strong>48 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹1,150</span>
+                    <span class="offer-price">₹999</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹849</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Amaron Pro Bike Rider 4Ah" data-price="999" data-exchange="150">Order Now</button>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="battery-card" data-type="bike">
+                <span class="tag">Self-Start • Bike / Scooty</span>
+                <h3>Exide Xplore 12XL5L-B 5Ah</h3>
+                <p class="specs">Capacity: <strong>5Ah</strong> | Warranty: <strong>48 Months</strong></p>
+                <div class="price-box">
+                    <span class="base-price">MRP: ₹1,350</span>
+                    <span class="offer-price">₹1,199</span>
+                    <span class="exchange-price">After Old Battery Exchange: <strong>₹999</strong></span>
+                </div>
+                <button type="button" class="order-card-btn" data-model="Exide Xplore 5Ah" data-price="1199" data-exchange="200">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Inline Order & On-Site Installation Form -->
+    <section id="order" class="order-section">
+        <div class="section-header">
+            <h2>Book Instant Battery Delivery & Installation</h2>
+            <p>45-minute doorstep delivery & free fitment across Mathura & Chhatikara Road</p>
+        </div>
+
+        <div class="order-container">
+            <!-- Left Side: Customer & Battery Form -->
+            <form id="orderForm" class="order-form-card">
+                <h3>Customer & Installation Details</h3>
+
+                <div class="form-group">
+                    <label for="selectedBattery">Selected Battery Model</label>
+                    <select id="selectedBattery" required>
+                        <option value="Amaron Hi-Way 12V 35Ah" data-price="3999" data-exchange="1000">Amaron Hi-Way 12V 35Ah (₹3,999)</option>
+                        <option value="Exide Mileage 12V 45Ah" data-price="4800" data-exchange="1200">Exide Mileage 12V 45Ah (₹4,800)</option>
+                        <option value="Luminous Red Charge 150Ah" data-price="11500" data-exchange="3000">Luminous Red Charge 150Ah (₹11,500)</option>
+                        <option value="Exide InvaTubular 200Ah" data-price="14900" data-exchange="3700">Exide InvaTubular 200Ah (₹14,900)</option>
+                        <option value="Amaron Pro Bike Rider 4Ah" data-price="999" data-exchange="150">Amaron Pro Bike Rider 4Ah (₹999)</option>
+                        <option value="Exide Xplore 5Ah" data-price="1199" data-exchange="200">Exide Xplore 5Ah (₹1,199)</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="orderQty">Quantity</label>
+                        <input type="number" id="orderQty" value="1" min="1" max="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deliverySlot">Preferred Time Slot</label>
+                        <select id="deliverySlot" required>
+                            <option value="Express (Within 45 Mins)">Express (Within 45 Mins)</option>
+                            <option value="Morning (9 AM - 12 PM)">Morning (9 AM - 12 PM)</option>
+                            <option value="Afternoon (12 PM - 4 PM)">Afternoon (12 PM - 4 PM)</option>
+                            <option value="Evening (4 PM - 8 PM)">Evening (4 PM - 8 PM)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Old Battery Exchange Checkbox -->
+                <div class="exchange-toggle">
+                    <input type="checkbox" id="exchangeCheck" checked>
+                    <label for="exchangeCheck">Exchange Old Battery for Instant Discount</label>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="custName">Full Name</label>
+                        <input type="text" id="custName" placeholder="Apna naam likhein" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custPhone">Mobile Number</label>
+                        <input type="tel" id="custPhone" placeholder="+91 98XXX XXXXX" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="custAddress">Full Address & Landmark (Mathura)</label>
+                    <textarea id="custAddress" rows="2" placeholder="House No, Colony / Chhatikara Road, Vrindavan / Mathura" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentMode">Payment Mode (Pay After Installation)</label>
+                    <select id="paymentMode">
+                        <option value="UPI / QR on Delivery">UPI / QR Code on Delivery</option>
+                        <option value="Cash on Installation">Cash on Installation</option>
+                        <option value="Card Swipe at Doorstep">Card Swipe at Doorstep</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="confirm-order-btn">Confirm Doorstep Order</button>
+            </form>
+
+            <!-- Right Side: Live Price Summary -->
+            <div class="price-summary-card">
+                <h3>Live Order Summary</h3>
+                <div class="summary-row">
+                    <span>Battery Model:</span>
+                    <strong id="summaryModel">Amaron Hi-Way 12V 35Ah</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Base Price (<span id="summaryQty">1</span>x):</span>
+                    <span id="summaryBase">₹3,999</span>
+                </div>
+                <div class="summary-row discount">
+                    <span>Old Battery Exchange Discount:</span>
+                    <span id="summaryDiscount">- ₹1,000</span>
+                </div>
+                <div class="summary-row">
+                    <span>Doorstep Delivery & Installation:</span>
+                    <span class="free-tag">FREE</span>
+                </div>
+                <hr>
+                <div class="summary-total">
+                    <span>Total Payable:</span>
+                    <strong id="summaryTotal">₹2,999</strong>
+                </div>
+                <p class="summary-note">*Technician will verify old battery Ah rating on-site before final billing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Live Technician Dispatch & Tracking -->
+    <section id="track" class="track-section">
+        <div class="section-header">
+            <h2>Live Technician Dispatch & Order Tracking</h2>
+            <p>Track your battery delivery & doorstep installation status in real time</p>
+        </div>
+
+        <div class="track-card">
+            <!-- Order ID Lookup Bar -->
+            <form id="trackForm" class="track-lookup">
+                <input type="text" id="trackOrderId" value="HKEW-4821" placeholder="Enter Order ID (e.g. HKEW-4821)" required>
+                <button type="submit" class="track-btn">Track Status</button>
+            </form>
+
+            <!-- Active Tracking Info -->
+            <div class="track-meta">
+                <div>
+                    <span class="meta-label">Order ID:</span>
+                    <strong id="displayOrderId">HKEW-4821</strong>
+                </div>
+                <div>
+                    <span class="meta-label">Estimated Arrival:</span>
+                    <strong id="displayEta" class="eta-badge">22 Mins (Chhatikara Road Route)</strong>
+                </div>
+            </div>
+
+            <!-- 4-Stage Horizontal Progress Bar -->
+            <div class="progress-steps" id="progressSteps">
+                <div class="step completed" data-stage="1">
+                    <div class="step-circle">1</div>
+                    <span>Confirmed</span>
+                </div>
+                <div class="step active" data-stage="2">
+                    <div class="step-circle">2</div>
+                    <span>Dispatched</span>
+                </div>
+                <div class="step" data-stage="3">
+                    <div class="step-circle">3</div>
+                    <span>Installing</span>
+                </div>
+                <div class="step" data-stage="4">
+                    <div class="step-circle">4</div>
+                    <span>Completed</span>
+                </div>
+            </div>
+
+            <!-- Technician Card + Quick Actions -->
+            <div class="tech-box">
+                <div class="tech-info">
+                    <h4>Technician: Rajesh Kumar (Senior Battery Specialist)</h4>
+                    <p>Rating: <strong>★ 4.9 / 5</strong> • Vehicle: Service Van (UP-85)</p>
+                </div>
+                <div class="tech-actions">
+                    <a href="tel:+919876543210" class="call-btn">Call Technician</a>
+                    <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Admin & Dispatch Dashboard -->
+    <section id="admin" class="admin-section">
+        <div class="section-header">
+            <h2>Admin & Technician Dispatch Dashboard</h2>
+            <p>Manage incoming orders, assign technicians, and monitor battery stock levels</p>
+        </div>
+
+        <div class="admin-card">
+            <!-- KPI Summary Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-box">
+                    <span>Today's Orders</span>
+                    <strong id="kpiOrders">14</strong>
+                </div>
+                <div class="kpi-box">
+                    <span>Active Technicians</span>
+                    <strong>3 / 4 Online</strong>
+                </div>
+                <div class="kpi-box warning">
+                    <span>Low Stock Alerts</span>
+                    <strong>2 Models</strong>
+                </div>
+            </div>
+
+            <!-- Incoming Orders Table -->
+            <div class="admin-grid">
+                <div class="orders-panel">
+                    <h3>Incoming & Active Orders</h3>
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer & Area</th>
+                                    <th>Battery</th>
+                                    <th>Technician</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminOrderBody">
+                                <tr>
+                                    <td><strong>HKEW-4821</strong></td>
+                                    <td>Ramesh Verma (Chhatikara Rd)</td>
+                                    <td>Luminous 150Ah</td>
+                                    <td>Rajesh Kumar</td>
+                                    <td><button type="button" class="dispatch-btn" onclick="alert('HKEW-4821 marked as Dispatched!')">Dispatch</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>HKEW-4822</strong></td>
+                                    <td>Priya Sharma (Vrindavan Gate)</td>
+                                    <td>Amaron 35Ah</td>
+                                    <td>Unassigned</td>
+                                    <td><button type="button" class="assign-btn" onclick="alert('Technician assigned to HKEW-4822!')">Assign Tech</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Stock Alerts Panel -->
+                <div class="stock-panel">
+                    <h3>Inventory & Stock Alerts</h3>
+                    <ul class="stock-list">
+                        <li class="stock-low">
+                            <span>Exide InvaTubular 200Ah</span>
+                            <strong>Only 2 left</strong>
+                        </li>
+                        <li class="stock-low">
+                            <span>Amaron Pro Bike Rider 4Ah</span>
+                            <strong>Only 3 left</strong>
+                        </li>
+                        <li class="stock-ok">
+                            <span>Amaron Hi-Way 12V 35Ah</span>
+                            <strong>18 in stock</strong>
+                        </li>
+                        <li class="stock-ok">
+                            <span>Luminous Red Charge 150Ah</span>
+                            <strong>11 in stock</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

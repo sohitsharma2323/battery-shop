@@ -1,0 +1,47 @@
+const express = require('express');
+const mongoose = require('mongoose');
+
+const app = express();
+const PORT = process.env.PORT || 5000;
+
+// Middleware
+app.use(express.json());
+
+// MongoDB Connection
+mongoose.connect('mongodb://localhost:27017/harikrishna_db')
+  .then(() => console.log('MongoDB Connected'))
+  .catch(err => console.error(err));
+
+// Order Schema & Model
+const orderSchema = new mongoose.Schema({
+  orderId: String,
+  customerName: String,
+  phone: String,
+  battery: String,
+  price: Number,
+  status: String
+});
+
+const Order = mongoose.model('Order', orderSchema);
+
+// Routes
+app.get('/api/orders', async (req, res) => {
+  try {
+    const orders = await Order.find();
+    res.json(orders);
+  } catch (err) {
+    res.status(500).send(err.message);
+  }
+});
+
+app.post('/api/orders', async (req, res) => {
+  try {
+    const newOrder = new Order(req.body);
+    const saved = await newOrder.save();
+    res.json(saved);
+  } catch (err) {
+    res.status(400).send(err.message);
+  }
+});
+
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
