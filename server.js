@@ -25,6 +25,9 @@ const orderSchema = new mongoose.Schema({
 const Order = mongoose.model('Order', orderSchema);
 
 // Routes
+app.get('/', (req, res) => {
+  res.sendFile(__dirname + '/index.html');
+});
 app.get('/api/orders', async (req, res) => {
   try {
     const orders = await Order.find();
