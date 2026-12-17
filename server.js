@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const path = require('path');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
 
 // Middleware
 app.use(express.json());
@@ -53,7 +53,7 @@ app.post('/api/orders', async (req, res) => {
   }
 });
 
-app.listen(process.env.PORT,'0.0.0.0', () => {
+app.listen(process.env.PORT||8080, '0.0.0.0', () => {
     console.log(`Server running on port ${process.env.PORT}`);
     
 });
