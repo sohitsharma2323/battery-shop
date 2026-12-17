@@ -46,7 +46,9 @@ app.post('/api/orders', async (req, res) => {
     res.status(400).send(err.message);
   }
 });
-
+app.get('/', (req, res) => {
+  res.send('Server is running');
+});
 app.listen(process.env.PORT || 3000, '0.0.0.0', () => {
     console.log(`Server running on port ${process.env.PORT || 3000}`);
 });
