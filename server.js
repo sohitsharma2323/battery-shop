@@ -54,6 +54,6 @@ app.post('/api/orders', async (req, res) => {
   }
 });
 
-app.listen(PORT || 3000, '0.0.0.0', () => {
-    console.log(`Server running on port ${PORT || 3000}`);
+app.listen(process.env.PORT || 3000, '0.0.0.0', () => {
+    console.log(`Server running on port ${process.env.PORT || 3000}`);
 });
