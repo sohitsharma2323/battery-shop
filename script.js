@@ -1,8 +1,8 @@
 // 1. Category Tabs Switching (Car/SUV, Two-Wheeler, Inverter, Solar)
-const tabs = document.querySelectorAll('.category-tabs .tab');
-const makeSelect = document.getElementById('makeSelect');
-const modelSelect = document.getElementById('modelSelect');
-const fuelSelect = document.getElementById('fuelSelect');
+//const tabs = document.querySelectorAll('.category-tabs .tab');
+//const makeSelect = document.getElementById('makeSelect');
+//const modelSelect = document.getElementById('modelSelect');
+//const fuelSelect = document.getElementById('fuelSelect');
 
 const categoryOptions = {
   car: {
