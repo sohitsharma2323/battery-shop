@@ -30,7 +30,6 @@ const orderSchema = new mongoose.Schema({
 
 const Order = mongoose.model('Order', orderSchema);
 
-app.get('/favicon.ico', (req, res) => res.status(204).end());
 // Routes
 app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, '/index.html'));
