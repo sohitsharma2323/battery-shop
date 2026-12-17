@@ -7,6 +7,7 @@ const PORT = process.env.PORT || 8080;
 
 // Middleware
 app.use(express.json());
+app.use(express.static(__dirname)); // Serves script.js, style.css, and images
 
 // MongoDB Connection
 if(!process.env.MONGO_URL) {
@@ -32,7 +33,7 @@ const Order = mongoose.model('Order', orderSchema);
 
 // Routes
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, '/index.html'));
+  res.sendFile(path.join(__dirname, 'index.html'));
 });
 app.get('/api/orders', async (req, res) => {
   try {
@@ -53,7 +54,6 @@ app.post('/api/orders', async (req, res) => {
   }
 });
 
-app.listen(process.env.PORT||8080, () => {
-    console.log(`Server running on port ${process.env.PORT}`);
-    
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Server running on port ${PORT}`);
 });
